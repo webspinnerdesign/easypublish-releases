@@ -7,7 +7,7 @@
     <type>package</type>
     <version>1.1.0</version>
     <client>site</client>
-    <infourl title="SVG in Mediabeheer 1.1.0">https://github.com/tjerkdj/easypublish-releases/releases/tag/svgmedia-v1.1.0</infourl>
+    <infourl title="SVG in Mediabeheer 1.1.0">https://github.com/webspinnerdesign/easypublish-releases/releases/tag/svgmedia-v1.1.0</infourl>
     <downloads>
       <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/svgmedia/pkg_svgmedia-1.1.0.zip</downloadurl>
     </downloads>
