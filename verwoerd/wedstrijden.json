@@ -1,0 +1,247 @@
+{
+    "nagekeken": "2026-12-30",
+    "wedstrijden": [
+        {
+            "id": "magic-marine-easter-regatta-2027-03",
+            "van": "2027-03-26",
+            "tot": "2027-03-29",
+            "naam": "Magic Marine Easter Regatta",
+            "plaats": "Braassemermeer",
+            "boten": [
+                "optimist"
+            ],
+            "link": "https://www.optimist.nl/",
+            "meer": ""
+        },
+        {
+            "id": "opti-spring-2027-04",
+            "van": "2027-04-03",
+            "tot": "2027-04-04",
+            "naam": "Opti Spring",
+            "plaats": "Port Zélande",
+            "boten": [
+                "optimist"
+            ],
+            "link": "https://www.optimist.nl/",
+            "meer": ""
+        },
+        {
+            "id": "united-4-medemblik-2027-04",
+            "van": "2027-04-10",
+            "tot": "2027-04-11",
+            "naam": "United 4 Medemblik",
+            "plaats": "Regatta Center Medemblik",
+            "boten": [
+                "optimist"
+            ],
+            "link": "https://www.united4sailing.org/",
+            "meer": "In 2026 voeren hier ook ILCA en RS Feva. De klassen voor 2027 staan nog niet vast."
+        },
+        {
+            "id": "united-4-bruinisse-2027-05",
+            "van": "2027-05-01",
+            "tot": "2027-05-02",
+            "naam": "United 4 Bruinisse",
+            "plaats": "Bruinisse",
+            "boten": [
+                "optimist"
+            ],
+            "link": "https://www.united4sailing.org/",
+            "meer": "In 2026 voeren hier ook ILCA, Splash en RS Feva. De klassen voor 2027 staan nog niet vast."
+        },
+        {
+            "id": "dutch-youth-regatta-2027-05",
+            "van": "2027-05-06",
+            "tot": "2027-05-09",
+            "naam": "Dutch Youth Regatta",
+            "plaats": "Bruinisse",
+            "boten": [
+                "optimist",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://dutchyouthregatta.org/",
+            "meer": ""
+        },
+        {
+            "id": "open-nk-ilca-masters-2027-05",
+            "van": "2027-05-06",
+            "tot": "2027-05-09",
+            "naam": "Open NK ILCA Masters",
+            "plaats": "WSV Hoorn",
+            "boten": [
+                "laser"
+            ],
+            "link": "https://lasermasters.nl/",
+            "meer": "Inschrijven kan vanaf 1 januari."
+        },
+        {
+            "id": "pinkster-combi-haarlem-2027-05",
+            "van": "2027-05-15",
+            "tot": "2027-05-16",
+            "naam": "Pinkster Combi Haarlem",
+            "plaats": "Haarlemsche Jachtclub",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/pinkster-combi-haarlem-weekend/",
+            "meer": ""
+        },
+        {
+            "id": "combi-loosdrecht-2027-05",
+            "van": "2027-05-29",
+            "tot": "2027-05-30",
+            "naam": "Combi Loosdrecht",
+            "plaats": "KWV Loosdrecht",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-loosdrecht/",
+            "meer": ""
+        },
+        {
+            "id": "combi-westeinder-2027-06",
+            "van": "2027-06-12",
+            "tot": "2027-06-13",
+            "naam": "Combi Westeinder",
+            "plaats": "WVNM Aalsmeer",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-westeinder-weekend/",
+            "meer": ""
+        },
+        {
+            "id": "wk-ilca-4-jeugd-2027-06",
+            "van": "2027-06-22",
+            "tot": "2027-06-30",
+            "naam": "WK ILCA 4 jeugd",
+            "plaats": "Qinhuangdao, China",
+            "boten": [
+                "laser"
+            ],
+            "link": "https://events.ilcasailing.org/site/event-list",
+            "meer": ""
+        },
+        {
+            "id": "combi-muiden-2027-07",
+            "van": "2027-07-10",
+            "tot": "2027-07-11",
+            "naam": "Combi Muiden",
+            "plaats": "KNZ&RV Muiden",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-muiden-weekend/",
+            "meer": ""
+        },
+        {
+            "id": "wk-rs-feva-2027-07",
+            "van": "2027-07-23",
+            "tot": "2027-07-27",
+            "naam": "WK RS Feva",
+            "plaats": "Arco, Gardameer, Italië",
+            "boten": [
+                "rs-feva"
+            ],
+            "link": "https://www.rssailing.com/2027-rs-tera-and-rs-feva-world-championships/",
+            "meer": ""
+        },
+        {
+            "id": "wk-ilca-6-jeugd-2027-08",
+            "van": "2027-08-21",
+            "tot": "2027-08-29",
+            "naam": "WK ILCA 6 jeugd",
+            "plaats": "Volos, Griekenland",
+            "boten": [
+                "laser"
+            ],
+            "link": "https://events.ilcasailing.org/site/event-list",
+            "meer": ""
+        },
+        {
+            "id": "combi-vinkeveen-2027-08",
+            "van": "2027-08-29",
+            "tot": "2027-08-29",
+            "naam": "Combi Vinkeveen",
+            "plaats": "WVA Vinkeveen",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-vinkeveen/",
+            "meer": ""
+        },
+        {
+            "id": "combi-kaag-training-2027-09",
+            "van": "2027-09-18",
+            "tot": "2027-09-18",
+            "naam": "Combi Kaag, training",
+            "plaats": "KWV de Kaag, Warmond",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-kaag-training/",
+            "meer": ""
+        },
+        {
+            "id": "combi-kaag-super-cup-2027-09",
+            "van": "2027-09-19",
+            "tot": "2027-09-19",
+            "naam": "Combi Kaag Super Cup",
+            "plaats": "KWV de Kaag, Warmond",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-kaag-super-cup-zondag-wedstrijden/",
+            "meer": ""
+        },
+        {
+            "id": "united-4-medemblik-2027-09",
+            "van": "2027-09-25",
+            "tot": "2027-09-26",
+            "naam": "United 4 Medemblik",
+            "plaats": "Regatta Center Medemblik",
+            "boten": [
+                "optimist"
+            ],
+            "link": "https://www.united4sailing.org/",
+            "meer": "In 2026 voeren hier ook ILCA en Splash. De klassen voor 2027 staan nog niet vast."
+        },
+        {
+            "id": "slotcombi-braassemermeer-2027-10",
+            "van": "2027-10-02",
+            "tot": "2027-10-03",
+            "naam": "Slotcombi Braassemermeer",
+            "plaats": "WV Braassemermeer, Roelofarendsveen",
+            "boten": [
+                "optimist",
+                "splash",
+                "laser",
+                "rs-feva"
+            ],
+            "link": "https://www.combiamsterdam.nl/evenement/combi-braassemermeer-weekend-slotcombi/",
+            "meer": ""
+        }
+    ]
+}
